@@ -1,0 +1,22 @@
+modele.pt            44.8 Mo  sha256 a768d76615aff682
+    print(decrire(fp32), f" ecart max de logit (lot de 4) : {ecart:.1e}")
+FileNotFoundError: [Errno 2] No such file or directory: 'model/modele.onnx'
+--- second export
+modele.pt            44.8 Mo  sha256 a768d76615aff682
+modele.onnx          44.8 Mo  sha256 7afed83e0a797861  ecart max de logit (lot de 4) : 5.7e-06
+modele_int8.onnx     11.3 Mo  sha256 c918bb91e68a2d2e
+total 197312
+-rw-r--r--@ 1 djessim.djb  staff    204379 Dec  7 18:47 manifeste_echantillon.csv
+-rw-r--r--  2 djessim.djb  staff  44774284 Dec  7 18:51 modele.onnx
+-rw-r--r--@ 1 djessim.djb  staff  44780171 Dec  7 18:47 modele.pt
+-rw-r--r--  2 djessim.djb  staff  11255363 Dec  7 18:51 modele_int8.onnx
+-rw-r--r--@ 1 djessim.djb  staff      2813 Dec  7 18:47 modele_meta.json
+poids sha: a768d76615aff682
+=== export 1
+code 0
+modele.pt            44.8 Mo  sha256 a768d76615aff682
+modele.onnx          44.8 Mo  sha256 7afed83e0a797861  ecart max de logit (lot de 4) : 5.7e-06
+=== export 2
+code 0
+modele.pt            44.8 Mo  sha256 a768d76615aff682
+modele.onnx          44.8 Mo  sha256 7afed83e0a797861  ecart max de logit (lot de 4) : 5.7e-06

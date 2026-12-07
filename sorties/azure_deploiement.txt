@@ -1,0 +1,18 @@
+date 2026-12-07T18:16:35Z
+Login Succeeded
+2.1.0: digest: sha256:66c6df37747a9270e08518e40dc0335af041f234be5b3f1a76381a6711d487f2 size: 4089
+duree push 11 s
+digest sha256:66c6df37747a9270e08518e40dc0335af041f234be5b3f1a76381a6711d487f2
+Succeeded
+B1
+Running
+principalId 13e1859e-95af-4a0a-a958-8ce6c7de25bf
+premier 200 apres 38 s
+Succeeded
+hostname avant 3ff847288fb8
+diag-dermascan-s5
+hostname apres 1b122236d6dc (attente 41 s)
+appel temoin a 2026-12-07T18:23:09Z
+{"decision":"a_examiner","probabilite_maligne":0.068065,"rappel_cible":0.9,"seuil":0.00038182637560628586,"version_modele":"2.1.0"}
+
+{'version': '2.1.0', 'version_deployee': '2.1.0', 'format': 'onnx', 'sha256_fichier_servi': '7afed83e0a797861de8a0a63437f9a88e22c9363290199148158c01976156a00'}

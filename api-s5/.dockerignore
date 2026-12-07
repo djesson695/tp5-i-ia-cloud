@@ -1,0 +1,12 @@
+**/__pycache__
+**/*.pyc
+**/*.pt
+**/*.csv
+**/*.zip
+**/*.md
+**/.DS_Store
+.venv/
+data/
+donnees/
+captures/
+.git

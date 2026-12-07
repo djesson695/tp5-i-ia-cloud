@@ -1,0 +1,6 @@
+debut conforme 2026-12-07T18:23:18Z
+temoin visible dans Log Analytics a 2026-12-07T18:27:48Z
+conforme (archive) : 600 appels, codes {200: 600}, a_examiner 164 (27.3%)
+debut derive 2026-12-07T18:33:26Z
+derive (eclairage) : 600 appels, codes {200: 600}, a_examiner 134 (22.3%)
+fin derive 2026-12-07T18:43:34Z

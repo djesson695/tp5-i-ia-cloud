@@ -1,0 +1,31 @@
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+/__w/pytorch/pytorch/third_party/ideep/mkl-dnn/third_party/xbyak_aarch64/src/util_impl_linux.h, 451: Can't read MIDR_EL1 sysfs entry
+1058 vignettes de validation (59 malignes), seuil 0.000382, controle ISIC_0104229 = 0.068066 (meta S4)
+ variante  taille_mo  p50_ms  p95_ms  proba_controle  rappel_au_seuil  alertes  roc_auc  ecart_max_proba  decisions_changees
+  pytorch       44.8   36.35   53.92        0.068066           0.8983      326   0.9027         0.000000                   0
+     onnx       44.8   24.39   26.44        0.068065           0.8983      326   0.9027         0.000004                   0
+onnx_int8       11.3   10.10   10.56        0.114223           0.9153      334   0.9034         0.210000                  34
+onnx vers a_examiner : 0  vers surveillance : 0  malignes parmi les changees : 0
+count    1058.000000
+mean        1.000000
+std         0.000005
+min         0.999982
+25%         0.999997
+50%         1.000000
+75%         1.000003
+max         1.000020
+onnx_int8 vers a_examiner : 21  vers surveillance : 13  malignes parmi les changees : 1
+count    1058.000000
+mean        1.185066
+std         0.480996
+min         0.297081
+25%         0.876235
+50%         1.097170
+75%         1.383335
+max         5.218652
+seuil 0.00038182637560628586
+              probabilite_maligne         ecart  a_examiner
+isic_id                                                    
+ISIC_1480614             0.000382 -2.911981e-09       False
+ISIC_5035525             0.000365 -1.710706e-05       False
+ISIC_0521019             0.000488  1.066724e-04        True

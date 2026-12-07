@@ -1,0 +1,12 @@
+// --- Requete 4 : la sortie du modele, au meme pas de temps ------------------------------
+// Une derive des entrees ne deplace pas forcement le taux d'alerte : les deux se lisent ensemble.
+AppServiceConsoleLogs
+| where TimeGenerated between (datetime(2026-12-07T18:20:00Z) .. datetime(2026-12-07T18:45:00Z))
+| where ResultDescription startswith "{"
+| extend j = parse_json(ResultDescription)
+| where toint(j.http_status) == 200
+| summarize taux_a_examiner = countif(tostring(j.decision) == "a_examiner") * 1.0 / count(),
+            p95_inference_ms = percentile(todouble(j.inference_ms), 95), appels = count()
+          by fenetre = bin(TimeGenerated, 5m)
+| order by fenetre asc
+| render timechart

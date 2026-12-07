@@ -1,0 +1,5 @@
+palier 1 users=10 debut 2026-12-07T18:46:17Z
+palier 1 fin 2026-12-07T18:49:18Z
+palier 2 users=20 debut 2026-12-07T18:49:18Z
+palier 2 fin 2026-12-07T18:52:18Z
+conteneur avant 1b122236d6dc apres 1b122236d6dc

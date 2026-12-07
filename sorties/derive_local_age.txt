@@ -1,0 +1,8 @@
+conforme (archive) : 400 appels, codes {200: 400}, a_examiner 103 (25.8%)
+derive (age) : 400 appels, codes {200: 400}, a_examiner 130 (32.5%)
+800 appels journalises, fenetre 200, seuil d'alerte PSI >= 0.25
+Taux a_examiner par phase : {'conforme': 0.2575, 'derive': 0.325}
+  tbp_tile_type        PSI derniere fenetre  0.0052 | max en flux conforme 0.0052 | aucune alerte apres le debut de la derive
+  age_tranche          PSI derniere fenetre  7.1129 | max en flux conforme 0.1146 | alerte 52 appels apres le debut de la derive
+  anatom_site_general  PSI derniere fenetre  0.0083 | max en flux conforme 0.0585 | aucune alerte apres le debut de la derive
+  sex                  PSI derniere fenetre  0.1108 | max en flux conforme 0.0294 | aucune alerte apres le debut de la derive

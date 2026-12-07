@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+.venv*/
+.env
+donnees
+donnees/
+/model/
+*.pt
+*.pdf
+!captures/*.pdf
+*.zip
+*.npy
+kaggle.json

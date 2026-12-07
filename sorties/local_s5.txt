@@ -1,0 +1,37 @@
+hors ligne : premier 200 apres 6.81 s
+{'version': '2.1.0', 'version_deployee': '2.1.0', 'format': 'onnx', 'sha256_fichier_servi': '7afed83e0a797861de8a0a63437f9a88e22c9363290199148158c01976156a00'}
+sha onnx 7afed83e0a797861de8a0a63437f9a88e22c9363290199148158c01976156a00
+{"decision":"a_examiner","probabilite_maligne":0.068065,"rappel_cible":0.9,"seuil":0.00038182637560628586,"version_modele":"2.1.0"}
+
+{"detail":"tbp_tile_type inconnu : 'UV'","error":"covariable invalide"}
+
+--- journal
+{"ts": "2026-12-07T18:00:43.415Z", "request_id": "7cbc9f44-98f0-44f8-8afd-14bfa45baf90", "model_version": "2.1.0", "image_digest": null, "patient_ref": "0ab979e73f5c5f22", "probabilite_maligne": 0.068065, "seuil_applique": 0.00038182637560628586, "rappel_cible": 0.9, "decision": "a_examiner", "covariables": {"age_tranche": "60-69", "sex": "male", "anatom_site_general": null, "tbp_tile_type": "3D: white"}, "inference_ms": 3231.3, "http_status": 200, "input_schema_version": "2.0", "env": "local"}
+{"ts": "2026-12-07T18:00:43.486Z", "request_id": "7128b2f0-ab69-4f88-b115-e8b190102f91", "model_version": "2.1.0", "image_digest": null, "patient_ref": null, "probabilite_maligne": null, "seuil_applique": 0.00038182637560628586, "rappel_cible": 0.9, "decision": null, "covariables": null, "inference_ms": null, "http_status": 400, "input_schema_version": "2.0", "env": "local"}
+IP_0000001 en clair dans le journal : 0
+latence defaut : p50 3036.07 ms p95 3147.52 ms
+memoire au repos 285.3MiB / 3.828GiB
+1 cpu, 1 fil : p50 3038.42 ms p95 3305.94 ms
+1 cpu, 8 fils : p50 7690.4 ms p95 8296.59 ms
+0B  CMD ["sh" "-c" "gunicorn -b 0.0.0.0:${PORT} …
+0B  EXPOSE map[8000/tcp:{}]
+0B  USER appuser
+3.53kB  RUN /bin/sh -c adduser -D -u 10001 appuser #…
+7.58kB  COPY app.py ./ # buildkit
+44.8MB  COPY model/ ./model/ # buildkit
+168MB  RUN /bin/sh -c apk add --no-cache py3.12-pip…
+414B  COPY requirements.txt ./ # buildkit
+0B  ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFER…
+0B  WORKDIR /app
+49.3MB  RUN /bin/sh -c apk add --no-cache python-3.1…
+25.7kB  apko
+160kB  apko
+174kB  apko
+208kB  apko
+227kB  apko
+384kB  apko
+704kB  apko
+805kB  apko
+1.13MB  apko
+7.21MB  apko
+7.3MB  apko

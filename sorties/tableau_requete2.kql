@@ -1,0 +1,9 @@
+// --- Requete 2 : composition du flux par fenetre de 5 minutes (graphique en aires) -------
+AppServiceConsoleLogs
+| where TimeGenerated between (datetime(2026-12-07T18:20:00Z) .. datetime(2026-12-07T18:45:00Z))
+| where ResultDescription startswith "{"
+| extend j = parse_json(ResultDescription)
+| where toint(j.http_status) == 200
+| extend eclairage = coalesce(tostring(j.covariables.tbp_tile_type), "absent")
+| summarize appels = count() by fenetre = bin(TimeGenerated, 5m), eclairage
+| render areachart
