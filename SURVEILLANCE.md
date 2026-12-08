@@ -72,6 +72,6 @@ Captures du tableau de bord (requêtes 2, 3 et 4) : `captures/tableau_*`. Les re
 | `az group exists` sur le groupe de séance | `false` |
 | Groupe du registre | toujours là, tags `1.0.0`, `2.0.0`, `2.1.0`, `s3-backup` |
 | Conteneurs de la séance | aucun |
-| Crédit restant et écart avec S4 | **À COMPLÉTER** |
+| Crédit restant et écart avec S4 | 27 € (relevé le 8 décembre), soit aucun écart visible avec le relevé du 7 décembre fait après S4 ; la facturation peut avoir du retard |
 
 **Question 6.1.** Je n'ai pas épinglé de tableau de bord, je réponds donc sans l'avoir observé. Un tableau de bord partagé est une ressource distincte, hors du groupe de séance : il survivrait, mais ses graphiques n'auraient plus de source et n'afficheraient plus rien. Pour que la surveillance survive, il faut garder l'espace Log Analytics dans un groupe permanent (comme le registre), avec les requêtes et la référence.
