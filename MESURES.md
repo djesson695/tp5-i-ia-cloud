@@ -89,7 +89,7 @@ Le tout premier passage a affiché une `FileNotFoundError` après le contrôle d
 
 ### Écarts avec le Dockerfile fourni
 
-La base figée par digest datait du 16/11. Au 07/12, le scan y trouve 16 CVE distinctes dans 7 paquets (openssl, glibc) : `captures/docker_scout_cves_base_fournie.txt`. J'ai remplacé le digest par celui du jour dans `api-s5/Dockerfile`.
+La base figée par digest datait du 16/11. Au 07/12, le scan y trouve 16 CVE distinctes dans 7 paquets (openssl, glibc) : `captures/docker_scout_cves_base_fournie.txt`. J'ai remplacé le digest par celui du jour dans `api-s5/Dockerfile` (l'original est conservé sous `api-s5/Dockerfile.fourni`).
 
 ### Mesure 5 : image S5
 

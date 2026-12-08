@@ -11,7 +11,7 @@ Fixé le 07/12/2026 à 18:49, avant tout export et toute mesure.
 | Écart max. de probabilité pour « le même modèle » (ONNX / PyTorch) | 1e-5 | tolérance de concordance de S4 |
 | Décisions changées max. pour garder la même famille de version | 1 | seule la lésion posée exactement sur le seuil peut basculer par arrondi |
 | Covariable surveillée en priorité | `tbp_tile_type` | le risque annoncé : un centre en lumière polarisée seule |
-| Statistique de dérive | PSI | celle de `derive.py` |
+| Statistique de dérive | PSI | celle de `scripts/derive.py` |
 | Seuil d'alerte du PSI | 0,25 | convention usuelle d'un changement important |
 | Seuil de surveillance du PSI | 0,10 | convention usuelle d'un changement modéré |
 | Fenêtre glissante | 200 inférences | compromis entre délai et bruit |

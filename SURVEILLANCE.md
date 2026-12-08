@@ -48,7 +48,7 @@ Taux `a_examiner` : 25,8 % conforme, 32,5 % dérivé.
 
 ## Mesure 10 : surveillance en ligne
 
-7 décembre 2026, heures UTC. 600 appels conformes puis 600 dérivés à 1 requête/s (`sorties/azure_rejeu.txt`, `journal_azure.jsonl`, `sorties/psi_5min_azure.tsv`).
+7 décembre 2026, heures UTC. 600 appels conformes puis 600 dérivés à 1 requête/s (`sorties/azure_rejeu.txt`, `surveillance/journal_azure.jsonl`, `sorties/psi_5min_azure.tsv`).
 
 | Relevé | Valeur |
 |---|---|
@@ -57,7 +57,7 @@ Taux `a_examiner` : 25,8 % conforme, 32,5 % dérivé.
 | PSI d'éclairage par 5 min, phase conforme | 0,0006 à 0,0042 |
 | Début de la dérive | 18:33:26 |
 | Première fenêtre de 5 min au-dessus du seuil | 18:35 (la fenêtre mixte de 18:30 reste à 0,058) |
-| Délai d'alerte de `derive.py` sur le journal Azure | **97 inférences** |
+| Délai d'alerte de `scripts/derive.py` sur le journal Azure | **97 inférences** |
 
 Captures du tableau de bord (requêtes 2, 3 et 4) : `captures/tableau_*`. Les requêtes ont été exécutées dans Log Analytics **sans être épinglées** sur un tableau de bord partagé. Pour la lisibilité, les versions `_lisible` des requêtes 3 et 4 n'affichent que les courbes utiles (`project` ajouté).
 
